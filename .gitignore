@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+data/s2_windows/EA/
+data/s2_windows/SAH/
+data/s2_windows/KAL/
+data/worldcover/
+data/features/
+experiments/*/results/
+experiments/*/runs/
+experiments/*/figures/
+*.npy
+*.pt
