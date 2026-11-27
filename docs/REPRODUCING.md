@@ -14,7 +14,7 @@ The first script downloads the Sentinel-2 L2A true-colour windows from the Earth
 
 ## Experiments
 
-Each script writes to a `results/` folder inside its experiment directory. The figure scripts only read those results.
+Each script writes to a `results/` folder inside its experiment directory, and the figure scripts only read those results. The `results/` folders in the repository contain the outputs used in the paper (CSV and JSON, about 5 MB), so tables and figures can be checked or redrawn without re-running the experiments.
 
 ```
 EXP-CENTRAL-01   central permutation experiment (Table 4, Fig. 3): run.py, analyse.py, figures.py

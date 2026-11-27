@@ -1,0 +1,22 @@
+{
+ "REAL_confirm": {
+  "median_nn_dist": 295.059326171875,
+  "p05": 189.0238067626953,
+  "frac_below_real_p01": 0.01
+ },
+ "B5_M1_independent": {
+  "median_nn_dist": 300.7116394042969,
+  "p05": 118.52420806884766,
+  "frac_below_real_p01": 0.088
+ },
+ "M3_context": {
+  "median_nn_dist": 284.3501281738281,
+  "p05": 100.73132209777832,
+  "frac_below_real_p01": 0.094
+ },
+ "B7_ppca": {
+  "median_nn_dist": 362.35064697265625,
+  "p05": 279.4722534179688,
+  "frac_below_real_p01": 0.0
+ }
+}

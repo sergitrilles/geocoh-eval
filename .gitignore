@@ -6,7 +6,7 @@ data/s2_windows/SAH/
 data/s2_windows/KAL/
 data/worldcover/
 data/features/
-experiments/*/results/
+# results are included (outputs used in the paper)
 experiments/*/runs/
 experiments/*/figures/
 *.npy

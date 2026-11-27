@@ -1,0 +1,15 @@
+{
+ "multiset_equal_by_condition": {
+  "A": true,
+  "A-flip": false,
+  "C2": true,
+  "D4": true,
+  "D8": true,
+  "B": true,
+  "E": true,
+  "F": false
+ },
+ "fid_A": 201.13023287511015,
+ "fid_perm": 201.13023172074816,
+ "abs_diff": 1.1543619962139928e-06
+}

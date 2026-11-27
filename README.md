@@ -49,7 +49,7 @@ Images are square uint8 RGB arrays whose side is a multiple of the tile size. Se
 
 ## Reproducing the paper
 
-The Sentinel-2 and WorldCover windows (about 420 MB) are not in the repository. `data/fetch_s2_windows.py` and `data/fetch_worldcover.py` download them again from public sources, and `data/verify_checksums.py` checks them against the SHA-1 values in `data/s2_windows/manifest.csv`. `docs/REPRODUCING.md` lists the script behind each table and figure. The preregistration and the deviations from it are in the `PREREGISTRATION.md`, `DEVIATIONS.md` and `INCIDENTS.md` files of each experiment.
+The Sentinel-2 and WorldCover windows (about 420 MB) are not in the repository. `data/fetch_s2_windows.py` and `data/fetch_worldcover.py` download them again from public sources, and `data/verify_checksums.py` checks them against the SHA-1 values in `data/s2_windows/manifest.csv`. `docs/REPRODUCING.md` lists the script behind each table and figure. The outputs used in the paper are included in the `results/` folder of each experiment. The preregistration and the deviations from it are in the `PREREGISTRATION.md`, `DEVIATIONS.md` and `INCIDENTS.md` files of each experiment.
 
 Everything except the diffusion training runs on CPU. For training we used one RTX 5090; any NVIDIA GPU with 24 GB should work.
 

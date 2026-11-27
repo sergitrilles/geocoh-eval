@@ -1,0 +1,26 @@
+{
+ "M1": {
+  "share_tile_sd_below_real_p01": 0.0,
+  "share_pixel_sd_below_real_p01": 0.0,
+  "median_tile_sd": 43.538475036621094
+ },
+ "M2": {
+  "share_tile_sd_below_real_p01": 0.0,
+  "share_pixel_sd_below_real_p01": 0.0,
+  "median_tile_sd": 21.842626571655273
+ },
+ "M3": {
+  "share_tile_sd_below_real_p01": 0.025,
+  "share_pixel_sd_below_real_p01": 0.025,
+  "median_tile_sd": 13.187033653259277
+ },
+ "M8": {
+  "share_tile_sd_below_real_p01": 0.05,
+  "share_pixel_sd_below_real_p01": 0.025,
+  "median_tile_sd": 10.287789821624756
+ },
+ "REAL": {
+  "median_tile_sd": 9.67929458618164,
+  "thr_tile_sd_p01": 3.7669552850723265
+ }
+}
