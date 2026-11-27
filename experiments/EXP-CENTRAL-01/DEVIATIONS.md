@@ -1,0 +1,4 @@
+# Deviations from PREREGISTRATION.md (EXP-CENTRAL-01)
+
+1. **H5 numerical tolerance.** The preregistered criterion |Δ| < 1e-9 between A-flip and A for the organisation metrics failed in the float32 pipeline: max |Δ| = 7.7e-8 (Moran) and 6.1e-5 DN² (tile variogram). The cause is float32 summation order after mirroring. Recomputed in float64, the maximum difference is 5.7e-14 (`results/h5_float64_check.json`). H5 is therefore reported as **supported, with exact invariance up to float64 rounding**, and the float32 failure is disclosed. No other analysis was changed.
+2. **KID standard deviation at the 64-px scale.** When the subset size equals the full set (N = 1000), KID has zero subset variance (SD ≈ 1e-15). This is not an uncertainty estimate. FID/KID uncertainty for this experiment is not reported at those scales; EXP-BENCH-01 uses half-size subsets.
