@@ -1,6 +1,6 @@
 # geocoh-eval
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24583206.svg)](https://doi.org/10.5281/zenodo.24583206)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24583205.svg)](https://doi.org/10.5281/zenodo.24583205)
 
 Code for the paper "Same tiles, different territories: what evaluation metrics detect about spatial organisation in synthetic Sentinel-2 mosaics" (submitted to Computers & Geosciences).
 
@@ -69,6 +69,6 @@ docs/          user guide, reproduction notes
 
 ## License
 
-MIT. Sentinel-2 data are under the Copernicus open data licence and ESA WorldCover under CC-BY 4.0. If you use the code, please cite the paper and the archived release, doi:10.5281/zenodo.24583206 (see `CITATION.cff`).
+MIT. Sentinel-2 data are under the Copernicus open data licence and ESA WorldCover under CC-BY 4.0. If you use the code, please cite the paper and the archived release used in it, v1.0.1, doi:10.5281/zenodo.24583299 (see `CITATION.cff`).
 
 Contact: Sergio Trilles, INIT, Universitat Jaume I (strilles@uji.es).
