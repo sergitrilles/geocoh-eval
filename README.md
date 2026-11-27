@@ -1,5 +1,7 @@
 # geocoh-eval
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24583206.svg)](https://doi.org/10.5281/zenodo.24583206)
+
 Code for the paper "Same tiles, different territories: what evaluation metrics detect about spatial organisation in synthetic Sentinel-2 mosaics" (submitted to Computers & Geosciences).
 
 Generative models of satellite imagery are usually trained on small tiles, and large synthetic areas are then built by putting tiles next to each other. The usual metrics (FID, KID) are computed over sets of tiles, so they cannot tell whether the tiles are arranged like a real landscape. This repository contains the tools we used to test that: controls built by rearranging real Sentinel-2 tiles, a set of edge, organisation and land-cover statistics, and the scripts for all the experiments in the paper, including a small diffusion benchmark.
@@ -67,6 +69,6 @@ docs/          user guide, reproduction notes
 
 ## License
 
-MIT. Sentinel-2 data are under the Copernicus open data licence and ESA WorldCover under CC-BY 4.0. If you use the code, please cite the paper (`CITATION.cff`).
+MIT. Sentinel-2 data are under the Copernicus open data licence and ESA WorldCover under CC-BY 4.0. If you use the code, please cite the paper and the archived release, doi:10.5281/zenodo.24583206 (see `CITATION.cff`).
 
 Contact: Sergio Trilles, INIT, Universitat Jaume I (strilles@uji.es).

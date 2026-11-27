@@ -11,6 +11,9 @@ authors:
   - family-names: "Trilles"
     given-names: "Sergio"
 license: MIT
+version: 1.0.0
+doi: 10.5281/zenodo.24583206
+repository-code: "https://github.com/sergitrilles/geocoh-eval"
 preferred-citation:
   type: article
   title: "Same tiles, different territories: what evaluation metrics detect about spatial organisation in synthetic Sentinel-2 mosaics"
