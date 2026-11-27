@@ -1,0 +1,14 @@
+{
+  "title": "geocoh-eval: evaluating the spatial organisation of synthetic Sentinel-2 mosaics",
+  "upload_type": "software",
+  "description": "Code accompanying the paper \"Same tiles, different territories: what evaluation metrics detect about spatial organisation in synthetic Sentinel-2 mosaics\". It contains permutation-based controls built from real Sentinel-2 tiles, edge, organisation and land-cover statistics, the scripts of all experiments in the paper (including a diffusion benchmark), tutorials and a synthetic test dataset.",
+  "creators": [
+    {"name": "Jastrzębska, Aleksandra", "affiliation": "Universitat Jaume I"},
+    {"name": "Ramos, Francisco", "affiliation": "Universitat Jaume I"},
+    {"name": "González, Carlos", "affiliation": "Universitat Jaume I; Universitat Oberta de Catalunya"},
+    {"name": "Trilles, Sergio", "affiliation": "Universitat Jaume I"}
+  ],
+  "license": "MIT",
+  "keywords": ["generative models", "evaluation metrics", "spatial autocorrelation", "Sentinel-2", "diffusion models", "landscape pattern"],
+  "access_right": "open"
+}
