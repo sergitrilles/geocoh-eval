@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "geocoh-eval: permutation-controlled evaluation of the spatial organisation of synthetic Earth-surface imagery"
+authors:
+  - family-names: "Jastrzębska"
+    given-names: "Aleksandra"
+  - family-names: "Ramos"
+    given-names: "Francisco"
+  - family-names: "González"
+    given-names: "Carlos"
+  - family-names: "Trilles"
+    given-names: "Sergio"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Same tiles, different territories: what evaluation metrics detect about spatial organisation in synthetic Sentinel-2 mosaics"
+  authors:
+    - family-names: "Jastrzębska"
+      given-names: "Aleksandra"
+    - family-names: "Ramos"
+      given-names: "Francisco"
+    - family-names: "González"
+      given-names: "Carlos"
+    - family-names: "Trilles"
+      given-names: "Sergio"
+  journal: "Computers & Geosciences (submitted)"
+  year: 2026
