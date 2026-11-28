@@ -67,6 +67,11 @@ tests/         unit tests
 docs/          user guide, reproduction notes
 ```
 
+## Changes in v1.0.4
+
+- Fig. 1 (`figures/make_fig0_framework.py`) redrawn as a plain five-panel figure; panel (c) plots the response of
+  Moran's I, block KID and the seam ratio to the controls from the results of EXP-CENTRAL-01.
+
 ## Changes in v1.0.3
 
 - Fig. 8 (`figures/make_figures_rev.py`): M2 and M8 are plotted relative to real mosaics on the same 56-px support,
@@ -86,6 +91,6 @@ docs/          user guide, reproduction notes
 
 ## License
 
-MIT. Sentinel-2 data are under the Copernicus open data licence and ESA WorldCover under CC-BY 4.0. If you use the code, please cite the paper and the archived release used in it, v1.0.3 (all versions: doi:10.5281/zenodo.24583205; see `CITATION.cff`).
+MIT. Sentinel-2 data are under the Copernicus open data licence and ESA WorldCover under CC-BY 4.0. If you use the code, please cite the paper and the archived release used in it, v1.0.4 (all versions: doi:10.5281/zenodo.24583205; see `CITATION.cff`).
 
 Contact: Sergio Trilles, INIT, Universitat Jaume I (strilles@uji.es).

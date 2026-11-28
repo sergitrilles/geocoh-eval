@@ -11,7 +11,7 @@ authors:
   - family-names: "Trilles"
     given-names: "Sergio"
 license: MIT
-version: 1.0.3
+version: 1.0.4
 date-released: 2026-11-28
 doi: 10.5281/zenodo.24583205
 repository-code: "https://github.com/sergitrilles/geocoh-eval"
