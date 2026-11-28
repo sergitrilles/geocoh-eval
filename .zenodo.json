@@ -1,7 +1,7 @@
 {
   "title": "geocoh-eval: evaluating the spatial organisation of synthetic Sentinel-2 mosaics",
   "upload_type": "software",
-  "description": "Code accompanying the paper \"Same tiles, different territories: what evaluation metrics detect about spatial organisation in synthetic Sentinel-2 mosaics\". It contains permutation-based controls built from real Sentinel-2 tiles, edge, organisation and land-cover statistics, the scripts of all experiments in the paper (including a diffusion benchmark), tutorials, a synthetic test dataset, and the result files (CSV/JSON) behind every table and figure of the paper.",
+  "description": "Code accompanying the paper \"Evaluating the spatial organisation of synthetic Sentinel-2 mosaics with permutation-based controls\". It contains permutation-based controls built from real Sentinel-2 tiles, edge, organisation and land-cover statistics, the scripts of all experiments in the paper (including a diffusion benchmark), tutorials, a synthetic test dataset, and the result files (CSV/JSON) behind every table and figure of the paper.",
   "creators": [
     {
       "name": "Jastrzębska, Aleksandra",
@@ -30,5 +30,5 @@
     "landscape pattern"
   ],
   "access_right": "open",
-  "version": "1.0.4"
+  "version": "1.0.5"
 }

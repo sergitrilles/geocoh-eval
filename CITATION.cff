@@ -11,13 +11,13 @@ authors:
   - family-names: "Trilles"
     given-names: "Sergio"
 license: MIT
-version: 1.0.4
+version: 1.0.5
 date-released: 2026-11-28
 doi: 10.5281/zenodo.24583205
 repository-code: "https://github.com/sergitrilles/geocoh-eval"
 preferred-citation:
   type: article
-  title: "Same tiles, different territories: what evaluation metrics detect about spatial organisation in synthetic Sentinel-2 mosaics"
+  title: "Evaluating the spatial organisation of synthetic Sentinel-2 mosaics with permutation-based controls"
   authors:
     - family-names: "Jastrzębska"
       given-names: "Aleksandra"
