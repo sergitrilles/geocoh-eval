@@ -67,6 +67,12 @@ tests/         unit tests
 docs/          user guide, reproduction notes
 ```
 
+## Changes in v1.0.3
+
+- Fig. 8 (`figures/make_figures_rev.py`): M2 and M8 are plotted relative to real mosaics on the same 56-px support,
+  with their own reference band, and the intervals of the real reference resample whole windows.
+- Fig. 1: wording of the acceptance criterion.
+
 ## Changes in v1.0.2
 
 - Overlap mosaics (M2, M8): seams are measured where newly generated content starts (8 px after each multiple of
@@ -80,6 +86,6 @@ docs/          user guide, reproduction notes
 
 ## License
 
-MIT. Sentinel-2 data are under the Copernicus open data licence and ESA WorldCover under CC-BY 4.0. If you use the code, please cite the paper and the archived release used in it, v1.0.2 (all versions: doi:10.5281/zenodo.24583205; see `CITATION.cff`).
+MIT. Sentinel-2 data are under the Copernicus open data licence and ESA WorldCover under CC-BY 4.0. If you use the code, please cite the paper and the archived release used in it, v1.0.3 (all versions: doi:10.5281/zenodo.24583205; see `CITATION.cff`).
 
 Contact: Sergio Trilles, INIT, Universitat Jaume I (strilles@uji.es).

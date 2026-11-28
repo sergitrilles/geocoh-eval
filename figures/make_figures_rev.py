@@ -169,51 +169,77 @@ METHODS = [('REAL_confirm', 'Real (independent)', 'o'), ('B0_random', 'B0 random
 
 
 def fig7():
-    """Benchmark: deviation from real calibration mosaics on separate dimensions (no aggregate index). Mean and 95%
-    bootstrap CI over mosaics; grey band: central 90% of the real calibration mosaics."""
+    """Benchmark: deviation from real calibration mosaics on separate dimensions (no aggregate index).
+    v1.0.3: M2 and M8 are shown on their true tile grid (EXP-REVIEW-02/overlap_fix.py) and relative to real mosaics on
+    the same 56-px support (EXP-REVIEW-02/equal_support.py), with their own grey segment; all other rows relative to the
+    real mosaics on 64-px cells. Markers: means; bars: descriptive 95% bootstrap intervals (mosaics resampled for
+    generated sets, whole windows for the real set). Grey band: central 90% of the real calibration mosaics."""
     B = SOURCES['bench']
     P = rd(B / 'per_map.csv') + (rd(B / 'per_map_extra.csv') if (B / 'per_map_extra.csv').exists() else [])
     PS = rd(B / 'per_map_seeds.csv') if (B / 'per_map_seeds.csv').exists() else []
-    # M2 and M8 on their true tile grid (seams at 56k+8, aligned 56-px cells): EXP-REVIEW-02/overlap_fix.py
     FIX = E / 'EXP-REVIEW-02/results/overlap_fix_per_map.csv'
+    R56 = E / 'EXP-REVIEW-02/results/equal_support_real_per_map.csv'
+    fixed = set()
     if FIX.exists():
         fx = rd(FIX); fixed = {r['method'] for r in fx}
         P = [r for r in P if r['method'] not in fixed] + fx
+    P56 = rd(R56) if R56.exists() else []
     SEEDMAP = {'B5_M1_independent': ['B5_M1_independent_ts1', 'B5_M1_independent_ts2'], 'M3_context': ['M3_context_ts1', 'M3_context_ts2']}
     rng = np.random.default_rng(0)
-    real = lambda k: np.array([float(r[k]) for r in P if r['method'] == 'REAL_calib' and r.get(k) not in (None, '')])
-    real_moran = real('moran_tile').mean(); real_v1 = np.median(real('vario_tile_1'))
-    dims = [('ratio_L1', 'Edges\nabsolute log seam ratio', lambda v: abs(np.log(max(v, 1e-6))), 'abs'),
-            ('vario_tile_1', 'Adjacent tiles\nlog(lag-1 variogram / real)', lambda v: np.log(max(v, 1e-6) / real_v1), 'signed'),
-            ('moran_tile', "Whole mosaic\nMoran's I − real mean", lambda v: v - real_moran, 'signed'),
-            ('proxy_ratio_sem_mismatch', 'Semantics\nabsolute log mismatch ratio', lambda v: abs(np.log(max(v, 1e-6))), 'abs')]
+    col_of = lambda rows, m, k: np.array([float(r[k]) for r in rows if r['method'] == m and r.get(k) not in (None, '')])
+    ref = {64: P, 56: P56 if P56 else P}
+    stat = {s: dict(moran=col_of(ref[s], 'REAL_calib', 'moran_tile').mean(), v1=np.median(col_of(ref[s], 'REAL_calib', 'vario_tile_1')))
+            for s in (64, 56)}
+    def trans(key, v, s):
+        if key in ('ratio_L1', 'proxy_ratio_sem_mismatch'):
+            return abs(np.log(max(v, 1e-6)))
+        if key == 'vario_tile_1':
+            return np.log(max(v, 1e-6) / stat[s]['v1'])
+        return v - stat[s]['moran']
+    dims = [('ratio_L1', 'Edges\nabsolute log seam ratio', 'abs'),
+            ('vario_tile_1', 'Adjacent tiles\nlog(lag-1 variogram / real)', 'signed'),
+            ('moran_tile', "Whole mosaic\nMoran's I − real mean", 'signed'),
+            ('proxy_ratio_sem_mismatch', 'Semantics\nabsolute log mismatch ratio', 'abs')]
+    def series(rows, m, key, s):
+        out = [(int(r['map']), trans(key, float(r[key]), s)) for r in rows if r['method'] == m and r.get(key) not in (None, '')]
+        out = [(i, x) for i, x in out if np.isfinite(x)]
+        return np.array([i for i, _ in out]), np.array([x for _, x in out])
+    def band(key, kind, s):
+        _, rc = series(ref[s], 'REAL_calib', key, s)
+        return (0, np.percentile(rc, 90)) if kind == 'abs' else (np.percentile(rc, 5), np.percentile(rc, 95))
     fig, ax = plt.subplots(1, 4, figsize=(7.2, 3.7), sharey=True)
     names = [m for m in METHODS if any(r['method'] == m[0] for r in P)]
-    for k, (key, ttl, f, kind) in enumerate(dims):
+    for k, (key, ttl, kind) in enumerate(dims):
         a = ax[k]
-        vals = lambda rows, m: np.array([f(float(r[key])) for r in rows if r['method'] == m and r.get(key) not in (None, '')])
-        rc = vals(P, 'REAL_calib')
-        if kind == 'abs':
-            a.axvspan(0, np.percentile(rc, 90), color='#e6e6e3', zorder=0, lw=0)
-        else:
-            a.axvspan(np.percentile(rc, 5), np.percentile(rc, 95), color='#e6e6e3', zorder=0, lw=0); a.axvline(0, color='#8a8a85', lw=0.6)
+        lo, hi = band(key, kind, 64)
+        a.axvspan(lo, hi, color='#e6e6e3', zorder=0, lw=0)
+        if kind != 'abs':
+            a.axvline(0, color='#8a8a85', lw=0.6)
         for i, (m, lab, mk) in enumerate(names):
-            v = vals(P, m); v = v[np.isfinite(v)]
-            bs = [rng.choice(v, len(v)).mean() for _ in range(2000)]
+            s = 56 if m in fixed else 64
+            if s == 56:
+                l2, h2 = band(key, kind, 56)
+                a.fill_betweenx([i - 0.42, i + 0.42], l2, h2, color='#d6d6d2', zorder=0.5, lw=0)
+            idx, v = series(P, m, key, s)
+            if m.startswith('REAL'):                       # resample whole windows (4 quadrants each)
+                w = idx // 4; units = [v[w == u] for u in np.unique(w)]
+                bs = [np.concatenate([units[j] for j in rng.integers(0, len(units), len(units))]).mean() for _ in range(2000)]
+            else:
+                bs = [rng.choice(v, len(v)).mean() for _ in range(2000)]
             col = INK if m.startswith('REAL') else (PAL[0] if m.startswith(('M2', 'M3', 'M8', 'B5', 'B6', 'B4', 'M1')) else PAL[1])
             a.errorbar(v.mean(), i, xerr=[[v.mean() - np.percentile(bs, 2.5)], [np.percentile(bs, 97.5) - v.mean()]], fmt=mk,
                        color=col, ms=4.5, capsize=2, lw=1)
             for sm in SEEDMAP.get(m, []):
-                w = vals(PS, sm); w = w[np.isfinite(w)]
-                if len(w):
-                    a.plot(w.mean(), i, mk, mfc='none', mec=col, ms=4.5, mew=0.8)
+                _, w_ = series(PS, sm, key, 64)
+                if len(w_):
+                    a.plot(w_.mean(), i, mk, mfc='none', mec=col, ms=4.5, mew=0.8)
         a.set_title(ttl, loc='left', fontsize=6.3, x=0.05)
         if kind == 'abs':
             a.set_xscale('symlog', linthresh=0.1)
         panel(a, 'abcd'[k])
     ax[0].set_yticks(range(len(names))); ax[0].set_yticklabels([n[1] for n in names], fontsize=6.2); ax[0].invert_yaxis()
-    fig.text(0.99, 0.01, 'grey band: central 90% of real calibration mosaics · blue: diffusion-based · orange: non-generative / linear · open markers: training seeds 1, 2',
-             ha='right', fontsize=5.8, color=INK2)
+    fig.text(0.99, 0.01, 'grey band: central 90% of real calibration mosaics (darker segment for M2, M8: same 56-px support) · blue: diffusion-based · orange: non-generative / linear · open markers: training seeds 1, 2',
+             ha='right', fontsize=5.6, color=INK2)
     fig.tight_layout(rect=(0, 0.03, 1, 1), w_pad=0.4); save(fig, 'fig7_benchmark')
 
 

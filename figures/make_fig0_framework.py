@@ -148,7 +148,7 @@ for i, m in enumerate(metr):
             bg.text(x0 + j * dx, y, '–', fontsize=T_LABEL, color='#9a9a9a', ha='center', va='center')
         else:
             bg.plot([x0 + j * dx], [y], 'o', ms=5.6, mfc=(INK if v else 'white'), mec=INK, mew=0.6)
-bg.text(P3[0] + P3[2] / 2, 0.085, 'filled: passes the check. A metric is kept as a\nmeasure of organisation only if it passes all three',
+bg.text(P3[0] + P3[2] / 2, 0.098, 'filled: passes the check. A metric is kept for the\norganisation these controls represent only if\nit passes all three',
         fontsize=T_NOTE, color=INK2, ha='center', va='center', linespacing=1.25)
 
 # 5 scale -----------------------------------------------------------------
