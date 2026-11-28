@@ -1,0 +1,9 @@
+ratio_L1 ICC=0.000 done
+vario_tile_1 ICC=0.696 done
+moran_tile ICC=0.281 done
+proxy_ratio_sem_mismatch ICC=0.000 done
+ratio_grad_disc ICC=0.000 done
+vario_tile_2 ICC=0.637 done
+vario_tile_3 ICC=0.613 done
+vario_tile_4 ICC=0.548 done
+written experiments\EXP-E1-CLUSTER\results

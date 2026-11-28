@@ -1,0 +1,21 @@
+{
+ "M2_aligned_overlap": {
+  "median_ratio_at_56k": 0.996168730593062,
+  "mean_ratio_at_56k": 0.9946391092215278,
+  "median_ratio_at_56k_plus_8": 1.6801829659692578,
+  "mean_ratio_at_56k_plus_8": 1.6926819872755985
+ },
+ "M8_context_plus_aligned_overlap": {
+  "median_ratio_at_56k": 1.012834813880787,
+  "mean_ratio_at_56k": 1.0054578170061865,
+  "median_ratio_at_56k_plus_8": 1.3874350611192197,
+  "mean_ratio_at_56k_plus_8": 1.391762264300159
+ },
+ "B4_original_overlap": {
+  "median_ratio_at_56k": 2.0087915323843806,
+  "mean_ratio_at_56k": 2.0165715188830062,
+  "median_ratio_at_56k_plus_8": 1.9351606674111466,
+  "mean_ratio_at_56k_plus_8": 1.941467462631001
+ },
+ "M1_check_stride64": 8.78074529592691
+}

@@ -1,0 +1,12 @@
+REAL_calib 92
+REAL_confirm 80
+ratio_L1 {'REAL_confirm': (0.151, 0.216), 'M2_M1_aligned_overlap': (1.0, 0.0001), 'M8_context_plus_aligned_overlap': (1.0, 0.0001)}
+ratio_grad_disc {'REAL_confirm': (0.086, 0.8762), 'M2_M1_aligned_overlap': (1.0, 0.0001), 'M8_context_plus_aligned_overlap': (1.0, 0.0001)}
+ratio_border_ssim {'REAL_confirm': (0.138, 0.4062), 'M2_M1_aligned_overlap': (1.0, 0.0001), 'M8_context_plus_aligned_overlap': (0.795, 0.0001)}
+moran_tile {'REAL_confirm': (0.074, 0.972), 'M2_M1_aligned_overlap': (0.625, 0.0001), 'M8_context_plus_aligned_overlap': (0.465, 0.0002)}
+vario_tile_1 {'REAL_confirm': (0.184, 0.3476), 'M2_M1_aligned_overlap': (0.913, 0.0001), 'M8_context_plus_aligned_overlap': (0.285, 0.0904)}
+vario_tile_2 {'REAL_confirm': (0.154, 0.5327), 'M2_M1_aligned_overlap': (0.902, 0.0001), 'M8_context_plus_aligned_overlap': (0.208, 0.3464)}
+vario_tile_3 {'REAL_confirm': (0.17, 0.4679), 'M2_M1_aligned_overlap': (0.837, 0.0001), 'M8_context_plus_aligned_overlap': (0.204, 0.3727)}
+vario_tile_4 {'REAL_confirm': (0.133, 0.6937), 'M2_M1_aligned_overlap': (0.783, 0.0001), 'M8_context_plus_aligned_overlap': (0.204, 0.362)}
+proxy_ratio_sem_mismatch {'REAL_confirm': (0.103, 0.7835), 'M2_M1_aligned_overlap': (0.698, 0.0001), 'M8_context_plus_aligned_overlap': (0.122, 0.777)}
+multiplicity {'n_sig_unadj': 41, 'n_sig_holm': 40, 'n_sig_bh': 41} [('B1_nn_edge', 'moran_tile')]

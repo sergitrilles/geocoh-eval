@@ -1,0 +1,18 @@
+ratio_L1 ICC=0.000 done
+vario_tile_1 ICC=0.696 done
+moran_tile ICC=0.281 done
+proxy_ratio_sem_mismatch ICC=0.000 done
+ratio_grad_disc ICC=0.000 done
+vario_tile_2 ICC=0.637 done
+vario_tile_3 ICC=0.613 done
+vario_tile_4 ICC=0.548 done
+written experiments\EXP-E1-CLUSTER\results
+ratio_L1                   M8 seam L1 ratio             D=0.31  window-clustered p in [0.0055, 0.0081]  (null q99=0.298)
+proxy_ratio_sem_mismatch   M8 semantic mismatch         D=0.31  window-clustered p in [0.0125, 0.0169]  (null q99=0.322)
+proxy_ratio_sem_mismatch   M3 semantics, seed 2         D=0.31  window-clustered p in [0.0125, 0.0169]  (null q99=0.322)
+proxy_ratio_sem_mismatch   M3 semantics, seed 1         D=0.22  window-clustered p in [0.1406, 0.1759]  (null q99=0.322)
+vario_tile_1               M8 tile variogram lag 1      D=0.25  window-clustered p in [0.1681, 0.1972]  (null q99=0.395)
+vario_tile_1               M3 lag 1, seeds              D=0.20  window-clustered p in [0.3571, 0.4058]  (null q99=0.395)
+vario_tile_3               M3 lag 3, seeds (max)        D=0.39  window-clustered p in [0.0102, 0.0133]  (null q99=0.397)
+vario_tile_3               M3 lag 3, seeds (min)        D=0.27  window-clustered p in [0.1258, 0.1495]  (null q99=0.397)
+vario_tile_4               M3 lag 4, seeds (max)        D=0.39  window-clustered p in [0.0100, 0.0133]  (null q99=0.395)

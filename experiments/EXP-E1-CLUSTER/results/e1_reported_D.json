@@ -1,0 +1,95 @@
+{
+ "ratio_L1": {
+  "null_q95": 0.25,
+  "null_q99": 0.29782608695652174,
+  "items": {
+   "M8 seam L1 ratio": {
+    "D_reported": 0.31,
+    "p_cluster_range": [
+     0.005499725013749313,
+     0.008099595020248988
+    ]
+   }
+  }
+ },
+ "proxy_ratio_sem_mismatch": {
+  "null_q95": 0.266304347826087,
+  "null_q99": 0.3217391304347826,
+  "items": {
+   "M8 semantic mismatch": {
+    "D_reported": 0.31,
+    "p_cluster_range": [
+     0.012499375031248438,
+     0.01694915254237288
+    ]
+   },
+   "M3 semantics, seed 2": {
+    "D_reported": 0.31,
+    "p_cluster_range": [
+     0.012499375031248438,
+     0.01694915254237288
+    ]
+   },
+   "M3 semantics, seed 1": {
+    "D_reported": 0.22,
+    "p_cluster_range": [
+     0.14059297035148244,
+     0.17589120543972803
+    ]
+   }
+  }
+ },
+ "vario_tile_1": {
+  "null_q95": 0.3239130434782609,
+  "null_q99": 0.39456521739130435,
+  "items": {
+   "M8 tile variogram lag 1": {
+    "D_reported": 0.25,
+    "p_cluster_range": [
+     0.168091595420229,
+     0.19724013799310033
+    ]
+   },
+   "M3 lag 1, seeds": {
+    "D_reported": 0.2,
+    "p_cluster_range": [
+     0.35708214589270537,
+     0.4058297085145743
+    ]
+   }
+  }
+ },
+ "vario_tile_3": {
+  "null_q95": 0.3239130434782609,
+  "null_q99": 0.3967391304347826,
+  "items": {
+   "M3 lag 3, seeds (max)": {
+    "D_reported": 0.39,
+    "p_cluster_range": [
+     0.010249487525623718,
+     0.013299335033248337
+    ]
+   },
+   "M3 lag 3, seeds (min)": {
+    "D_reported": 0.27,
+    "p_cluster_range": [
+     0.12584370781460927,
+     0.1495425228738563
+    ]
+   }
+  }
+ },
+ "vario_tile_4": {
+  "null_q95": 0.325,
+  "null_q99": 0.39457608695652,
+  "items": {
+   "M3 lag 4, seeds (max)": {
+    "D_reported": 0.39,
+    "p_cluster_range": [
+     0.010049497525123744,
+     0.013349332533373332
+    ]
+   }
+  }
+ }
+}

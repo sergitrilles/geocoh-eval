@@ -1,0 +1,14 @@
+proxy accuracy 0.7837876319885254 stored 0.7837876319885254
+reproduction, largest abs differences: [('ratio_xcorr', 7.771561172376096e-16), ('seam_xcorr', 6.661338147750939e-16), ('int_xcorr', 2.220446049250313e-16), ('seam_L1', 0.0), ('seam_L2', 0.0)]
+M2_M1_aligned_overlap done
+M8_context_plus_aligned_overlap done
+ratio_L1 {'M2_M1_aligned_overlap': (1.0, 0.0001, 1.692), 'M8_context_plus_aligned_overlap': (1.0, 0.0001, 1.392)}
+ratio_grad_disc {'M2_M1_aligned_overlap': (1.0, 0.0001, 1.569), 'M8_context_plus_aligned_overlap': (1.0, 0.0001, 1.397)}
+ratio_border_ssim {'M2_M1_aligned_overlap': (1.0, 0.0001, 0.729), 'M8_context_plus_aligned_overlap': (0.73, 0.0001, 0.926)}
+moran_tile {'M2_M1_aligned_overlap': (0.571, 0.0001, 0.276), 'M8_context_plus_aligned_overlap': (0.483, 0.0001, 0.63)}
+vario_tile_1 {'M2_M1_aligned_overlap': (0.913, 0.0001, 482.236), 'M8_context_plus_aligned_overlap': (0.282, 0.1101, 39.183)}
+vario_tile_2 {'M2_M1_aligned_overlap': (0.902, 0.0001, 668.639), 'M8_context_plus_aligned_overlap': (0.208, 0.3565, 84.595)}
+vario_tile_3 {'M2_M1_aligned_overlap': (0.826, 0.0001, 716.784), 'M8_context_plus_aligned_overlap': (0.196, 0.412, 124.714)}
+vario_tile_4 {'M2_M1_aligned_overlap': (0.783, 0.0001, 734.857), 'M8_context_plus_aligned_overlap': (0.22, 0.2916, 160.402)}
+proxy_ratio_sem_mismatch {'M2_M1_aligned_overlap': (0.666, 0.0001, 0.757), 'M8_context_plus_aligned_overlap': (0.122, 0.8032, 1.003)}
+multiplicity {'n_sig_unadj': 41, 'n_sig_holm': 40, 'n_sig_bh': 41} [('B1_nn_edge', 'moran_tile')]

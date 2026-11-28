@@ -1,0 +1,9 @@
+moran_tile {'B4_M1_original_overlap': 0.258, 'M2_M1_aligned_overlap': 0.305, 'M8_context_plus_aligned_overlap': 0.493}
+vario_tile_1 {'B4_M1_original_overlap': 0.888, 'M2_M1_aligned_overlap': 0.87, 'M8_context_plus_aligned_overlap': 0.303}
+vario_tile_2 {'B4_M1_original_overlap': 0.877, 'M2_M1_aligned_overlap': 0.804, 'M8_context_plus_aligned_overlap': 0.208}
+vario_tile_3 {'B4_M1_original_overlap': 0.852, 'M2_M1_aligned_overlap': 0.761, 'M8_context_plus_aligned_overlap': 0.193}
+vario_tile_4 {'B4_M1_original_overlap': 0.812, 'M2_M1_aligned_overlap': 0.75, 'M8_context_plus_aligned_overlap': 0.212}
+family 48 significant unadjusted 39 Holm 37 BH 39
+changed by Holm: M8_context_plus_aligned_overlap ratio_L1 0.307 0.006899310068993101 0.0715
+changed by Holm: B1_nn_edge moran_tile 0.336 0.0064993500649935 0.0715
+repro {'B4_M1_original_overlap': 6.03234504570338e-08, 'M2_M1_aligned_overlap': 5.8927049684243116e-08, 'M8_context_plus_aligned_overlap': 6.767690097220225e-08}

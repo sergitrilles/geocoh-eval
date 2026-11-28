@@ -67,8 +67,19 @@ tests/         unit tests
 docs/          user guide, reproduction notes
 ```
 
+## Changes in v1.0.2
+
+- Overlap mosaics (M2, M8): seams are measured where newly generated content starts (8 px after each multiple of
+  the 56-px stride), not at the stride itself, which lies inside the previous tile; all per-mosaic statistics of
+  M2 and M8 are recomputed on their true tile grid and compared with real mosaics on the same 56-px support
+  (`experiments/EXP-REVIEW-02`). A unit test covers this case (`tests/test_overlap_boundaries.py`).
+- Window-level re-test of all benchmark decisions with Holm and Benjamini-Hochberg corrections
+  (`experiments/EXP-E1-CLUSTER`, `experiments/EXP-REVIEW-02/equal_support.py`).
+- KID of M2, M3 and M8 with equal crops per mosaic (`experiments/EXP-REVIEW-02/kid_equal.py`).
+- Figure scripts of the paper (`figures/`) and corrected figure numbers in `docs/REPRODUCING.md`.
+
 ## License
 
-MIT. Sentinel-2 data are under the Copernicus open data licence and ESA WorldCover under CC-BY 4.0. If you use the code, please cite the paper and the archived release used in it, v1.0.1, doi:10.5281/zenodo.24583299 (see `CITATION.cff`).
+MIT. Sentinel-2 data are under the Copernicus open data licence and ESA WorldCover under CC-BY 4.0. If you use the code, please cite the paper and the archived release used in it, v1.0.2 (all versions: doi:10.5281/zenodo.24583205; see `CITATION.cff`).
 
 Contact: Sergio Trilles, INIT, Universitat Jaume I (strilles@uji.es).
